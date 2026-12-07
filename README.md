@@ -140,7 +140,7 @@ If the library fails to load:
 
 - [Chatterbox TTS GitHub](https://github.com/resemble-ai/chatterbox)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
